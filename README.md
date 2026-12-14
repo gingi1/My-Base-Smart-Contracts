@@ -1,4 +1,13 @@
 
+
+## Latest update — December 14, 2026
+
+I registered Base Builder DApp in the Base Dashboard and integrated Builder Code **bc_89r3uyji** into minting, NFT level-ups, proposal creation and voting. One successful NFT level-up transaction has now been attributed to the app by the Base Dashboard. Separate onchain attribution tests for the other three actions remain pending.
+
+[Builder Code implementation and confirmed transaction](BUILDER_CODE.md) · [Project milestones](MILESTONES.md) · [Changelog](CHANGELOG.md)
+
+I also published the separate [Base Network Monitor](https://guenterwiestner.com/base-network-monitor/) and its [WordPress plugin source](https://github.com/gingi1/base-network-monitor).
+
 # 🔵 My Base Smart Contract Journey
 
 ![Built on Base](https://img.shields.io/badge/Built%20on-Base-0052FF)
