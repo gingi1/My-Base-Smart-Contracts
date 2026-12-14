@@ -6,6 +6,19 @@ smart contract experiments to a functional Web3 application.
 ---
 
 
+## December 14, 2026 – Builder Code attribution confirmed
+
+- Registered Base Builder DApp in the Base Dashboard: **bc_89r3uyji**.
+- Integrated the assigned ERC-8021 suffix into mint, level-up, proposal creation and voting.
+- Deployed the frontend update and confirmed one successful NFT level-up transaction was attributed to Base Builder DApp.
+- [Verified transaction](https://basescan.org/tx/0x27ae17f6c235ece909dd14437121510a91cb0a850f40495a57c6693a6631097b).
+- Mint, proposal and vote attribution have not yet been individually tested onchain.
+- Published the separate [Base Network Monitor source and documentation](https://github.com/gingi1/base-network-monitor).
+
+See [BUILDER_CODE.md](BUILDER_CODE.md) for implementation details and verification scope.
+
+---
+
 ## 🏆 November 25, 2026 – Base Builder DApp 2.0 & Contract Verification
 
 **Released Version:** v2.0.0  
