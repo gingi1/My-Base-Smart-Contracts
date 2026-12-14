@@ -2,6 +2,22 @@
 Alle wichtigen Änderungen an diesem Projekt werden hier dokumentiert.
 
 
+## 2026-12-14 – Builder Code integration
+
+### Added
+
+- Registered Builder Code **bc_89r3uyji** for Base Builder DApp.
+- Added a shared ethers v5 helper to append the ERC-8021 suffix to mint, levelUp, createProposal and vote.
+- Simulation uses the same suffixed calldata and connected sender as submission.
+- Added [integration and verification documentation](BUILDER_CODE.md).
+
+### Verified
+
+- Frontend deployed on Vercel.
+- One successful NFT level-up transaction was attributed to Base Builder DApp by the Base Dashboard.
+- [Onchain verification transaction](https://basescan.org/tx/0x27ae17f6c235ece909dd14437121510a91cb0a850f40495a57c6693a6631097b).
+- Individual attribution checks for mint, proposal creation and voting remain pending.
+
 ## [2.1.0] – 2026-11-26
 
 ### Added
