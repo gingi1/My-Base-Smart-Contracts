@@ -126,6 +126,18 @@ footer { text-align: center; padding: 20px; }
 </main>
 
 <script>
+// Registered to Base Builder DApp in dashboard.base.org on 2026-12-14.
+const BUILDER_CODE = "bc_89r3uyji";
+const BUILDER_DATA_SUFFIX = "0x62635f3839723375796a690b0080218021802180218021802180218021";
+
+// Populate first so simulation, gas estimation and submission use identical calldata.
+async function builderTransaction(contract, method, args = [], simulate = false) {
+  const request = await contract.populateTransaction[method](...args);
+  request.data = ethers.utils.hexConcat([request.data, BUILDER_DATA_SUFFIX]);
+  if (simulate) return provider.call({ ...request, from: account });
+  return signer.sendTransaction(request);
+}
+
 const NFT = "0x94c3896d45a64bc87ec903a42b83798d76434acf";
 const VOTING = "0xdf90e9afa4424c678edddf2005716bf751b9feaf";
 
@@ -488,8 +500,8 @@ async function refreshProposals() {
         btn.className = support ? "green" : "red";
         btn.disabled = true;
         btn.onclick = () => transact(
-          () => voting.vote(proposalId, support),
-          () => voting.callStatic.vote(proposalId, support)
+          () => builderTransaction(voting, "vote", [proposalId, support]),
+          () => builderTransaction(voting, "vote", [proposalId, support], true)
         );
         card.appendChild(btn);
       }
@@ -596,15 +608,15 @@ el("tokenId").oninput = () => {
 el("refreshVotes").onclick = () => withDashboardLock(refreshProposals);
 
 el("mint").onclick = () =>
-  transact(() => nft.mint(), () => nft.callStatic.mint());
+  transact(() => builderTransaction(nft, "mint", []), () => builderTransaction(nft, "mint", [], true));
 
 el("upgrade").onclick = async () => {
   try {
     const id = getTokenId();
     if (id !== upgradeTokenId) return;
     await transact(
-      () => nft.levelUp(id),
-      () => nft.callStatic.levelUp(id)
+      () => builderTransaction(nft, "levelUp", [id]),
+      () => builderTransaction(nft, "levelUp", [id], true)
     );
   } catch (err) {
     status(err.reason || err.message);
@@ -624,8 +636,8 @@ el("create").onclick = () => {
   const duration = days * 86400;
 
   transact(
-    () => voting.createProposal(description, duration),
-    () => voting.callStatic.createProposal(description, duration)
+    () => builderTransaction(voting, "createProposal", [description, duration]),
+    () => builderTransaction(voting, "createProposal", [description, duration], true)
   );
 };
 
