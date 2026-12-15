@@ -60,6 +60,12 @@ footer { text-align: center; padding: 20px; }
 #activityList { list-style: none; padding: 0; }
 #activityList time, #activityList a { display: block; margin-top: 6px; }
 #activityList time { color: #a1aac0; }
+.intro { line-height: 1.65; }
+.intro strong { color: #fff; }
+.projects li { margin: 14px 0; line-height: 1.5; }
+.projects p { margin: 4px 0 0; }
+.projects a { overflow-wrap: anywhere; }
+a:focus-visible { outline: 2px solid #70a0ff; outline-offset: 4px; }
 </style>
 </head>
 <body>
@@ -67,6 +73,8 @@ footer { text-align: center; padding: 20px; }
 <header>
   <h1>🔵 Base Builder DApp 2.1.0</h1>
   <p>Built on Base · by gingi.base.eth</p>
+  <p class="intro"><strong>Explore NFTs and onchain governance on Base.</strong><br>Browse public activity without a wallet. Connect a wallet on Base Mainnet to mint a Builder Pass, upgrade your NFT, or create and vote on proposals. Onchain transactions require network fees.</p>
+  <p><a href="#activityHeading">Explore activity without a wallet</a></p>
 </header>
 
 <section class="card">
@@ -114,6 +122,16 @@ footer { text-align: center; padding: 20px; }
   <button id="olderActivity" disabled>Load Older Activity</button>
   <p id="activityStatus" role="status"></p>
   <ul id="activityList"></ul>
+</section>
+
+<section class="card projects" aria-labelledby="projectsHeading">
+  <h2 id="projectsHeading">My other Base projects</h2>
+  <p>More from my personal building journey on Base.</p>
+  <ul>
+    <li><a href="https://guenterwiestner.com/base-network-monitor/" target="_blank" rel="noopener noreferrer nofollow">Base Network Monitor</a><p>Network metrics and native USDC supply on Base, with historical comparisons and an interactive chart.</p></li>
+    <li><a href="https://luisli-gold-b9iv.vercel.app/" target="_blank" rel="noopener noreferrer nofollow">Luisli Gold Dashboard</a><p>My earlier token dashboard for exploring LGOLD market and liquidity data.</p></li>
+    <li><a href="https://github.com/gingi1/tool-loan-base" target="_blank" rel="noopener noreferrer nofollow">Tool Loan on Base Sepolia</a><p>A separate testnet prototype for digital tool-loan receipts with two-party confirmations. Source and demo on GitHub.</p></li>
+  </ul>
 </section>
 
 <footer>
