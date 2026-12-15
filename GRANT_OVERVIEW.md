@@ -1,6 +1,6 @@
 # Base Builder DApp — project overview
 
-Draft for funding preparation · Updated 14 December 2026 · Not submitted
+Draft for funding preparation · Updated 15 December 2026 · Not submitted
 
 ## Short introduction
 
@@ -12,6 +12,7 @@ I am Günter Wiestner, an independent builder documenting my development work on
 | --- | --- |
 | Live DApp | https://my-base-smart-contracts.vercel.app/ |
 | Public source | https://github.com/gingi1/My-Base-Smart-Contracts |
+| Video demo | [Base Builder DApp — Builder Code Demo](https://github.com/gingi1/My-Base-Smart-Contracts/releases/tag/demo-2026-12-14) (`base-builder-demo.mp4`) |
 | Builder Code | bc_89r3uyji |
 | Attribution evidence | [BUILDER_CODE.md](BUILDER_CODE.md) |
 | Verified transaction | https://basescan.org/tx/0x27ae17f6c235ece909dd14437121510a91cb0a850f40495a57c6693a6631097b |
@@ -55,7 +56,7 @@ These are proposed deliverables, not commitments or completed work. Timing and f
 | 1 | Verify remaining attributed write actions | Successful mint, proposal and vote hashes checked for the registered code |
 | 2 | Test transaction edge cases | Documented rejection, simulation failure, account/network change and duplicate-click results |
 | 3 | Improve mobile and keyboard usability | Recorded checks of the primary flows at narrow widths and with keyboard navigation |
-| 4 | Publish a concise DApp walkthrough | Public video showing wallet-free browsing and one completed action |
+| 4 | Review the published DApp walkthrough | [Video demo published](https://github.com/gingi1/My-Base-Smart-Contracts/releases/tag/demo-2026-12-14); full recording review remains pending |
 | 5 | Collect external feedback | Record actual participant count, issues and resulting changes without invented adoption metrics |
 
 ## Support I would explore
